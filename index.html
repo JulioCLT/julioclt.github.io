@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Julio Azevedo — Estudante de ADS</title>
+  <meta name="description" content="Julio Azevedo, 20 anos, estudante de Análise e Desenvolvimento de Sistemas na Fatec Itu. Suporte técnico, redes e programação.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond&family=Jacquard+24&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    // Aplica o tema salvo antes da pintura para evitar flash.
+    try { var t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <a class="brand" href="#topo" aria-label="Início">
+      <span class="brand-mark" aria-hidden="true">JA</span>
+      <span class="brand-sub">Portfólio</span>
+    </a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Abrir menu">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+    </button>
+    <nav id="nav" class="nav">
+      <a href="#topo">Visão geral</a>
+      <a href="#sobre">Sobre mim</a>
+      <a href="#areas">Áreas</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#trajetoria">Trajetória</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <div class="header-tools">
+      <button class="icon-btn" id="theme-toggle" aria-label="Alternar tema claro/escuro">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg>
+      </button>
+      <a class="icon-btn" href="https://github.com/JulioCLT" target="_blank" rel="noopener" aria-label="GitHub">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.2-3.1-.1-.4-.5-1.6.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.6.2 2.8.1 3.2.8.8 1.2 1.9 1.2 3.1 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>
+      </a>
+      <a class="icon-btn" href="https://www.linkedin.com/in/julio-azevedo-678a48359/" target="_blank" rel="noopener" aria-label="LinkedIn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21H9z"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- HERO -->
+    <section class="hero" id="topo">
+      <a class="badge" href="#contato">
+        <span class="badge-label">Status</span>
+        <span class="badge-value"><span class="dot" aria-hidden="true"></span>Aberto a oportunidades em TI</span>
+      </a>
+      <h1 class="page-title">Julio Azevedo</h1>
+      <p class="role">Estudante de Análise e Desenvolvimento de Sistemas · Suporte técnico, redes e programação</p>
+      <p class="lede">
+        <span class="ink">Da bancada de hardware à linha de código:</span> aprendo rápido, me adapto a qualquer área
+        e transformo <code>curiosidade</code> em solução.
+      </p>
+      <p class="hero-links">
+        <a href="#sobre">Conhecer minha história</a> ·
+        <a href="curriculo-julio-azevedo.pdf" target="_blank" rel="noopener">Baixar currículo (PDF)</a>
+      </p>
+
+      <figure class="code card">
+        <div class="code-header">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m5 7 5 5-5 5M12 17h7"/></svg>
+          <figcaption>julio · ~/portfolio</figcaption>
+          <span class="chip chip-run"><i></i>online</span>
+        </div>
+        <pre class="term" aria-label="Terminal de apresentação"><span class="prompt">❯</span> <span id="hero-cmd">whoami</span><span class="caret" aria-hidden="true"></span><span id="hero-out" class="out"></span></pre>
+      </figure>
+    </section>
+
+    <!-- I. SOBRE MIM -->
+    <section class="section" id="sobre">
+      <div class="section-head"><h2>Sobre mim</h2><span>I</span></div>
+      <div class="about-wrap">
+      <figure class="portrait">
+        <img src="foto-julio.webp" alt="Foto de Julio Azevedo" width="640" height="800" loading="lazy">
+        <i></i><i></i><i></i><i></i>
+      </figure>
+      <div class="about">
+        <p>Tenho 20 anos e estou dando os primeiros passos na tecnologia. Sou proativo, busco aprendizado constante e me adapto com facilidade a diferentes áreas e ambientes.</p>
+        <p>Ainda não desenvolvi projetos para clientes: tudo o que construí até agora são projetos pessoais e de teste, e é com eles que coloco em prática o que aprendo. Meu objetivo é atuar em TI, em suporte técnico, infraestrutura ou desenvolvimento, e construir uma carreira sólida, com dedicação e evolução constante.</p>
+      </div>
+      </div>
+
+      <dl class="facts card">
+        <div><dt>Nome</dt><dd>Julio Azevedo</dd></div>
+        <div><dt>Idade</dt><dd>20 anos</dd></div>
+        <div><dt>Formação</dt><dd>Análise e Desenvolvimento de Sistemas · Fatec Itu <span class="chip chip-run"><i></i>cursando</span></dd></div>
+        <div><dt>Experiência</dt><dd>Iniciante · projetos pessoais e de estudo</dd></div>
+        <div><dt>Especialização</dt><dd>Suporte técnico, redes e infraestrutura, programação</dd></div>
+        <div><dt>Local</dt><dd>Sorocaba, SP</dd></div>
+      </dl>
+
+      <p class="list-label">Ferramentas que já uso</p>
+      <ul class="stack">
+        <li>Python</li><li>Java</li><li>C#</li><li>MySQL</li><li>Git &amp; GitHub</li>
+        <li>Word</li><li>Excel</li><li>PowerPoint</li><li>Photoshop</li><li>DaVinci Resolve</li>
+      </ul>
+      <ul class="skills" aria-label="Outros conhecimentos">
+        <li>Noções de manutenção elétrica</li><li>Inglês técnico (leitura)</li>
+      </ul>
+
+      <div class="actions">
+        <a class="btn" href="curriculo-julio-azevedo.pdf" target="_blank" rel="noopener">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg>
+          Baixar currículo (PDF)
+        </a>
+        <a class="btn btn-ghost" href="#contato">Falar comigo</a>
+      </div>
+    </section>
+
+    <!-- II. ÁREAS -->
+    <section class="section" id="areas">
+      <div class="section-head"><h2>Áreas de atuação</h2><span>II</span></div>
+      <p class="section-intro">Onde concentro meus estudos e onde quero começar a carreira.</p>
+      <div class="grid-3">
+        <a class="group" href="#trajetoria">
+          <div class="card card-pad">
+            <pre class="card-art" aria-hidden="true">CPU   ok
+RAM   ok
+SSD   ok
+SO    ok ✓</pre>
+            <h3 class="card-title">Suporte &amp; hardware <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></h3>
+            <p>Montagem, diagnóstico e manutenção de hardware e software, com atendimento claro ao usuário.</p>
+          </div>
+        </a>
+        <a class="group" href="#trajetoria">
+          <div class="card card-pad">
+            <pre class="card-art" aria-hidden="true">ping 192.168.0.1
+64 bytes  1 ms
+64 bytes  1 ms
+0% perda ✓</pre>
+            <h3 class="card-title">Redes &amp; infraestrutura <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></h3>
+            <p>Cabeamento estruturado, redes sem fio e fundamentos de infraestrutura.</p>
+          </div>
+        </a>
+        <a class="group" href="#trajetoria">
+          <div class="card card-pad">
+            <pre class="card-art" aria-hidden="true">print("olá")
+SELECT nome
+  FROM alunos;
+-- 1 linha ✓</pre>
+            <h3 class="card-title">Programação &amp; dados <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></h3>
+            <p>Lógica de programação com Python, Java e C#, e banco de dados MySQL.</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- III. PROJETOS -->
+    <section class="section" id="projetos">
+      <div class="section-head"><h2>Projetos</h2><span>III</span></div>
+      <p class="section-intro">Projetos pessoais e de estudo. A lista cresce junto com o curso.</p>
+      <div class="grid-2">
+        <a class="group" href="#topo">
+          <article class="card">
+            <div class="media" data-art="0" aria-hidden="true"></div>
+            <div class="card-body">
+              <h3 class="card-title">Este portfólio <span class="chip chip-run"><i></i>em construção</span></h3>
+              <p>Site pessoal feito à mão, sem frameworks: tema claro/escuro, terminal animado e cursor próprio.</p>
+              <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            </div>
+          </article>
+        </a>
+        <a class="group" href="https://github.com/JulioCLT" target="_blank" rel="noopener">
+          <article class="card">
+            <div class="media" data-art="2" aria-hidden="true"></div>
+            <div class="card-body">
+              <h3 class="card-title">Projetos de estudo <span class="chip">em breve</span></h3>
+              <p>Exercícios e testes dos cursos de programação e banco de dados, publicados aos poucos no GitHub.</p>
+              <ul class="tags"><li>Python</li><li>Java</li><li>C#</li><li>MySQL</li></ul>
+            </div>
+          </article>
+        </a>
+      </div>
+    </section>
+
+    <!-- IV. TRAJETÓRIA (do currículo) -->
+    <section class="section" id="trajetoria">
+      <div class="section-head"><h2>Trajetória</h2><span>IV</span></div>
+      <p class="section-intro">Formação, cursos e experiência, do mais recente ao mais antigo.</p>
+      <div class="steps">
+        <details open>
+          <summary><span class="num">01</span>ADS · Fatec Itu<span class="when">2026 — cursando</span></summary>
+          <div class="step-body card"><p>Análise e Desenvolvimento de Sistemas na Fatec Itu – Dom Amaury Castanho, no turno da manhã.</p></div>
+        </details>
+        <details>
+          <summary><span class="num">02</span>Drogaria São Paulo · Fechamento<span class="when">09/2026 — 11/2026</span></summary>
+          <div class="step-body card">
+            <ul class="bullets">
+              <li>Atendimento ao público com foco em agilidade e qualidade</li>
+              <li>Organização e controle de estoque</li>
+              <li>Apoio nas rotinas operacionais</li>
+              <li>Trabalho em equipe em ambiente dinâmico</li>
+              <li>Resolução de problemas no dia a dia</li>
+            </ul>
+          </div>
+        </details>
+        <details>
+          <summary><span class="num">03</span>Cursos Worktime<span class="when">complementar</span></summary>
+          <div class="step-body card">
+            <ul class="bullets">
+              <li>Pacote Office: Word, Excel e PowerPoint</li>
+              <li>Design gráfico com Photoshop</li>
+              <li>Edição de vídeo com DaVinci Resolve</li>
+              <li>GitHub com projetos práticos</li>
+              <li>Inglês técnico para leitura</li>
+            </ul>
+          </div>
+        </details>
+        <details>
+          <summary><span class="num">04</span>Cursos Microlins<span class="when">técnico</span></summary>
+          <div class="step-body card">
+            <ul class="bullets">
+              <li>Linguagens de programação: Python, Java e C# (iniciante)</li>
+              <li>Banco de dados SQL/MySQL</li>
+              <li>Hardware e software</li>
+              <li>Redes: cabeamento, infraestrutura e tecnologias wireless</li>
+              <li>Desenvolvimento e modelagem 3D (iniciante)</li>
+            </ul>
+          </div>
+        </details>
+        <details>
+          <summary><span class="num">05</span>Ensino médio<span class="when">2024</span></summary>
+          <div class="step-body card"><p>E.E. Professor Julio Bienrrimbach Lima.</p></div>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <section class="prefooter" id="contato">
+    <pre class="ascii" aria-hidden="true">░▒▓█▓▒░</pre>
+    <h2 class="page-title">Vamos conversar?</h2>
+    <p>Procuro minha primeira oportunidade em TI: estágio, suporte técnico ou desenvolvimento. Respondo rápido.</p>
+    <a class="email" href="mailto:julioazevedo992@gmail.com">julioazevedo992@gmail.com</a>
+    <div class="actions">
+      <a class="btn" href="https://mail.google.com/mail/?view=cm&fs=1&to=julioazevedo992@gmail.com" target="_blank" rel="noopener">Enviar e-mail pelo Gmail ↗</a>
+      <a class="btn btn-ghost" href="https://www.linkedin.com/in/julio-azevedo-678a48359/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a class="btn btn-ghost" href="https://github.com/JulioCLT" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-groups">
+      <nav aria-label="Navegar">
+        <h2>Navegar</h2>
+        <ul><li><a href="#sobre">Sobre mim</a></li><li><a href="#projetos">Projetos</a></li><li><a href="#trajetoria">Trajetória</a></li></ul>
+      </nav>
+      <nav aria-label="Contato">
+        <h2>Contato</h2>
+        <ul><li><a href="mailto:julioazevedo992@gmail.com">E-mail</a></li><li><a href="curriculo-julio-azevedo.pdf" target="_blank" rel="noopener">Currículo (PDF)</a></li></ul>
+      </nav>
+      <nav aria-label="Redes">
+        <h2>Redes</h2>
+        <ul><li><a href="https://github.com/JulioCLT" target="_blank" rel="noopener">GitHub ↗</a></li><li><a href="https://www.linkedin.com/in/julio-azevedo-678a48359/" target="_blank" rel="noopener">LinkedIn ↗</a></li></ul>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year">2026</span> Julio Azevedo · Sorocaba, SP</p>
+      <a href="#topo">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
